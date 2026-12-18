@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DiegoRamzx/DiegoRamzx/main/banner.jpg" width="100%" alt="Diego Ramirez - Aerospace Engineering & Computer Systems">
+  <img src="https://raw.githubusercontent.com/DiegoRamzx/DiegoRamzx/main/banner1.jpg" width="100%" alt="Diego Ramirez - Aerospace Engineering & Computer Systems">
 </p>
 
 <p align="center">
@@ -10,9 +10,7 @@
   <a href="mailto:diegoaramirezm4@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
-  <a href="https://portafolio-wheat-seven-56.vercel.app">
-    <img src="https://img.shields.io/badge/PORTFOLIO-121212?style=for-the-badge&logo=vercel&logoColor=white">
-  </a>
+  
 </p>
 
 ---

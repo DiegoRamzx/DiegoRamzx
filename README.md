@@ -1,5 +1,7 @@
 
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DiegoRamzx/DiegoRamzx/main/banner.jpg" width="100%" alt="Diego Ramirez - Aerospace & Systems">
+</p>
 <p align="center">
   <a href="www.linkedin.com/in/diego-ramirez-05a548367"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="diegoaramirezm4@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>

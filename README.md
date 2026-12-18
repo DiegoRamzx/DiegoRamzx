@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DiegoRamzx/DiegoRamzx/main/banner1.jpg" width="100%" alt="Diego Ramirez - Aerospace Engineering & Computer Systems">
+  <img src="https://raw.githubusercontent.com/DiegoRamzx/DiegoRamzx/main/banner.jpg" width="100%" alt="Diego Ramirez - Aerospace Engineering & Computer Systems">
 </p>
 
 <p align="center">

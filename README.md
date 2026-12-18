@@ -21,7 +21,7 @@
  * Represents Diego Ramirez.
  
  * major           Aircraft Engineering & Computer Systems
- * focus           Aerospace, Propulsion, Robotics & 3D Simulations.
+ * focus           Aerospace Engineering · Computational Simulation · Robotics & Embedded Systems
  * core_stack      Python, C, Java, Arduino, CAD (Inventor / Fusion 360).
  * current_goal    Developing advanced aeronautical simulations and autonomous avionics.
  * status          Building, modeling & coding.

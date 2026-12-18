@@ -84,7 +84,7 @@
   <a href="https://github.com/DiegoRamzx/simulador">
     <img src="https://img.shields.io/badge/REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
-  <a href="https://https://simulador-turboengine.vercel.app/">
+  <a href=https://simulador-turboengine.vercel.app/">
     <img src="https://img.shields.io/badge/LIVE_DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white">
   </a>
 </p>

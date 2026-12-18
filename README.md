@@ -16,3 +16,30 @@ Estudiante de **Ingeniería Aeronáutica** & **Sisistemas Computacionales**, enf
 ### 📫 Contacto
 * **Portafolio:** [portafolio-wheat-seven-56.vercel.app](https://portafolio-wheat-seven-56.vercel.app)
 * **GitHub:** [@DiegoRamzx](https://github.com/DiegoRamzx)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/DiegoRamzx/DiegoRamzx/main/assets/banner.jpg" width="100%" alt="Diego Ramirez - Aerospace & Systems">
+</p>
+
+<h1 align="center">Hey, I'm Diego Ramirez 👋</h1>
+
+<p align="center">
+  <a href="https://linkedin.com/in/tu-usuario"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:tu-correo@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://portafolio-wheat-seven-56.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-121212?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+```javascript
+/**
+ * Represents Diego Ramirez.
+ * 
+ * @param university      IPN UPIIG (Guanajuato, México).
+ * @param major           Aerospace Engineering.
+ * @param focus           Embedded Systems, Propulsion, Robotics & 3D Simulations.
+ * @param core_stack      Python, C, ROS 2, Three.js, R, CAD (Inventor / Fusion 360).
+ * @param current_goal    Developing advanced aeronautical simulations and autonomous avionics.
+ * @param status          Building, modeling & coding.
+ */

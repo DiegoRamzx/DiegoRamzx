@@ -61,3 +61,66 @@ Building projects that connect software development, computational engineering a
 \<p align="center">
 &#x20; \<i>Engineering ideas into working systems.\</i>
 \</p>
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table>
+<tr>
+<td width="50%">
+
+<h3 align="center">✈️ Aircraft Engine Simulator</h3>
+
+<p align="center">
+  <img src="IMAGEN_DEL_PROYECTO" width="100%">
+</p>
+
+<p align="center">
+  Interactive 3D aircraft engine simulator.
+</p>
+
+<p align="center">
+  <code>JavaScript</code>
+  <code>Three.js</code>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DiegoRamzx/simulador">
+    Repository
+  </a>
+  |
+  <a href="https://simulador-gray-beta.vercel.app/">
+    Live Demo
+  </a>
+</p>
+
+</td>
+
+<td width="50%">
+
+<h3 align="center">🧪 Material Hardness Simulator</h3>
+
+<p align="center">
+  <img src="IMAGEN_DEL_PROYECTO" width="100%">
+</p>
+
+<p align="center">
+  Brinell hardness prediction and statistical analysis.
+</p>
+
+<p align="center">
+  <code>JavaScript</code>
+  <code>Chart.js</code>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DiegoRamzx/SimuladorDureza">
+    Repository
+  </a>
+  |
+  <a href="https://simuladordureza.vercel.app/">
+    Live Demo
+  </a>
+</p>
+
+</td>
+</tr>
+</table>
